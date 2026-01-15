@@ -1,0 +1,8 @@
+{
+  "name": "Harvest Finance",
+  "description": "A professional, clean, and responsive corporate finance website template with AI-driven financial insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
